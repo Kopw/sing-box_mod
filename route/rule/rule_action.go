@@ -467,9 +467,6 @@ type RuleActionSniff struct {
 	StreamSniffers []sniff.StreamSniffer
 	PacketSniffers []sniff.PacketSniffer
 	Timeout        time.Duration
-	// OverrideDestination replaces an IP destination with the sniffed domain.
-	// Removed upstream in v1.14.5; BXtest keeps it for the legacy inbound sniff path.
-	OverrideDestination bool
 }
 
 func (r *RuleActionSniff) Type() string {
